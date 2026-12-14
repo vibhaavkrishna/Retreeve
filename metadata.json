@@ -1,0 +1,6 @@
+{
+  "name": "LexiconTree — BST Dictionary & C Word-Processor Lab",
+  "description": "Interactive Binary Search Tree dictionary visualizer, live word-processor spellchecker, preorder serialization lab, prefix-pruning simulator, and original C implementation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
